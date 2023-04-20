@@ -3,6 +3,7 @@ Harken! A warm and gracious welcome to the Plexorcist wiki, where knowledge and 
 In this tome, one shall find a comprehensive list of the contents therein, arranged in orderly fashion for the reader's ease of perusal:
 
 * [Installation](https://github.com/stefanbc/Plexorcist/wiki/Installation)
+* [Configuration](https://github.com/stefanbc/Plexorcist/wiki/Configuration)
 * [Running](https://github.com/stefanbc/Plexorcist/wiki/Running)
 * [I18N - King James Version](https://github.com/stefanbc/Plexorcist/wiki/I18N---King-James-Version)
 
