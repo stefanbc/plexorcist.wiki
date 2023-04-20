@@ -22,4 +22,4 @@ Give permissions to Plexorcist:
   chmod +x plexorcist.py
 ```
 
-Checkout how to run Plexorcist [here]().
+Checkout how to run Plexorcist [here](https://github.com/stefanbc/Plexorcist/wiki/Running).
