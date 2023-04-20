@@ -50,3 +50,11 @@ You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 ## PLEX_LIBRARY
 
 Same as before, open the Plex web interface. Open the library you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and use it as your `PLEX_LIBRARY` value.
+
+## WHITELIST
+
+You can add as many Movies or TV Shows you want in the whitelist and they will be ignored by Plexorcist.
+
+## I18N
+
+You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/Plexorcist/wiki/I18N---King-James-Version).
