@@ -58,3 +58,7 @@ You can add as many Movies or TV Shows you want in the whitelist and they will b
 ## I18N
 
 You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/Plexorcist/wiki/I18N---King-James-Version).
+
+***
+
+You can now run Plexorcist by following this [guide](https://github.com/stefanbc/Plexorcist/wiki/Running).
