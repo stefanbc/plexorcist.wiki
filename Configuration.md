@@ -51,6 +51,16 @@ You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
 Same as before, open the Plex web interface. Open the library you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and use it as your `PLEX_LIBRARY` value.
 
+## IFTTT_WEBHOOK
+
+This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info [here](https://ifttt.com/maker_webhooks).
+
+A valid `IFTTT_WEBHOOK` would look something like this:
+
+```
+  https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_IFTTT>
+```
+
 ## WHITELIST
 
 You can add as many Movies or TV Shows you want in the whitelist and they will be ignored by Plexorcist.
