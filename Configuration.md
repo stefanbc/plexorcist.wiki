@@ -16,11 +16,11 @@ You will also need to edit `plexorcist.config.json`. The default file looks like
         "MOVIE 1"
     ],
     "I18N": {
-        "WHITELISTED": "{} - {} is whitelisted!",
-        "WATCHED_VIDES_REMOVED": "{} - {} watched videos were removed and {} GB reclaimed:",
-        "NOTIFICATION": "{} - Notification sent!",
-        "IFTTT_ERROR": "{} - IFTTT Webhook URL not set!",
-        "NO_VIDEOS": "{} - No videos to delete!",
+        "WHITELISTED": "{} is whitelisted!",
+        "REMOVED": "{} watched videos were removed and {} GB reclaimed:",
+        "NOTIFICATION": "Notification sent!",
+        "IFTTT_ERROR": "IFTTT Webhook URL not set!",
+        "NO_VIDEOS": "No videos to delete!",
         "HTTPError": "HTTP error occurred: {}",
         "ConnectionError": "Error connecting: {}",
         "Timeout": "Timeout error occurred: {}",
