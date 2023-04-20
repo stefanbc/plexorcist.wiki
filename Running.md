@@ -4,12 +4,6 @@ Run Plexorcist using the following command:
   ./plexorcist.py
 ```
 
-If you want to output the log file after Plexorcist has finished running, you can use this command:
-
-```bash
-  ./plexorcist.py --cast
-```
-
 You can also set Plexorcist to run as a cronjob, like so:
 
 ```bash
