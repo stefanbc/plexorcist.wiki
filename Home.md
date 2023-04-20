@@ -1,1 +1,1 @@
-Welcome to the Plexorcist wiki!
+Harken! A warm and gracious welcome to the Plexorcist wiki, where knowledge and wisdom abound, and seekers of enlightenment shall find their fill. May all who enter here be blessed with understanding and clarity of thought.
