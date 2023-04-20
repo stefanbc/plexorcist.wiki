@@ -1,4 +1,8 @@
-Before running Plexorcist for the first time, you need to edit `plexorcist.config.json`. The default file looks like this:
+Before running Plexorcist for the first time, make sure this setting is enabled in your Plex installation. You can find it in `Settings/Library`.
+
+![Screenshot 2023-04-20 at 12 25 26 PM](https://user-images.githubusercontent.com/1278794/233322472-37f2baa5-1a2f-4b5f-a16f-54dd7eb96109.png)
+
+You will also need to edit `plexorcist.config.json`. The default file looks like this:
 
 ```json
 {
@@ -27,7 +31,7 @@ Before running Plexorcist for the first time, you need to edit `plexorcist.confi
 
 ## PLEX_HOSTNAME
 
-If you're running Plexorcist on the same machine as the Plex Media Server than you can leave this as `localhost` or change it to the appropriate hostname.
+If you're running Plexorcist on the same machine as Plex than you can leave this as `localhost` or change it to the appropriate hostname.
 
 ## PLEX_PORT
 
@@ -35,13 +39,13 @@ The default port is `32400`, but you can change it according to your installatio
 
 ## PLEX_TOKEN
 
-In the Plex web interface, open the page of any piece of media (this represents the last child of that media, whether it's a show or a movie). Next to the Edit button you should see three dots. Clicking on those should open a menu like in the bellow picture.
+In the Plex web interface, open the page of any piece of media (this represents the last child of that media, whether it's a show or a movie). Next to the Edit button you should see three dots. Clicking on those should open a menu like bellow.
 
 ![Screenshot 2023-04-20 at 12 10 09 PM](https://user-images.githubusercontent.com/1278794/233318377-4bbb3e7d-5cb4-4120-a432-29befdc5ffed.png)
 
 Click on `Get Info` and then in the modal that pops up, in the bottom left click on `View XML`. This will open the media metadata in the form of XML, in a new tab. From the URL of that tab you can extract the `X-Plex-Token` which coincidentally is the last parameter in the URL.
 
-You can now replace `<your_plex_token_here>` with `X-Plex-Token` value.
+You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
 ## PLEX_LIBRARY
 
