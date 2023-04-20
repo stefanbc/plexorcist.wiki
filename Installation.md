@@ -1,0 +1,27 @@
+## Installation
+
+Clone Plexorcist
+
+```bash
+  git clone https://github.com/stefanbc/Plexorcist.git
+```
+
+Open Plexorcist
+
+```bash
+  cd Plexorcist
+```
+
+Install the dependencies
+
+```bash
+  pip install -r requirements.txt
+```
+
+Give permissions to Plexorcist
+
+```bash
+  chmod +x plexorcist.py
+```
+
+Checkout how to run Plexorcist [here]().
