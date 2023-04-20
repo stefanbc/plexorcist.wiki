@@ -1,4 +1,4 @@
-Clone Plexorcist:
+Download the latest release zip file from [here](https://github.com/stefanbc/Plexorcist/releases) or clone the repo:
 
 ```bash
   git clone https://github.com/stefanbc/Plexorcist.git
