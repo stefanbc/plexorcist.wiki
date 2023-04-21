@@ -53,17 +53,17 @@ Same as before, open the Plex web interface. Open the library or libraries you w
 
 ## IFTTT_WEBHOOK
 
-This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info [here](https://ifttt.com/maker_webhooks).
+This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info, on how to use IFTTT webhooks, [here](https://ifttt.com/maker_webhooks).
 
 A valid `IFTTT_WEBHOOK` would look something like this:
 
 ```
-  https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_IFTTT>
+https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_IFTTT>
 ```
 
 ## WHITELIST
 
-You can add as many Movies or TV Shows you want in the whitelist and they will be ignored by Plexorcist.
+You can add as many Movies and TV Shows you want, in the whitelist, and they will be ignored by Plexorcist.
 
 ## I18N
 
@@ -71,4 +71,4 @@ You can change the strings to another language or if you're feeling extra fancy 
 
 ***
 
-You can now run Plexorcist by following this [guide](https://github.com/stefanbc/Plexorcist/wiki/Running).
+If you followed this guide correctly, you should be able to run Plexorcist by following this [guide](https://github.com/stefanbc/Plexorcist/wiki/Running).
