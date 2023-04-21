@@ -19,6 +19,7 @@ token = <your_plex_token_here>
 libraries = 0, 1
 ifttt_webhook = <your_ifttt_webhook_url_here>
 whitelist = SERIES 1, MOVIE 1
+older_than = 1d 4h 30m
 [i18n]
 whitelisted = {} is whitelisted!
 removed = {} watched videos were removed and {} GB reclaimed:
@@ -62,6 +63,20 @@ https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_I
 ## whitelist
 
 You can add as many Movies and TV Shows you want, in the whitelist, and they will be ignored by Plexorcist.
+
+## older_than
+
+Plexorcist gives you the ability to delete only videos older than a set time. The value for this parameter can be either `0` or something like `1d 3h 4m`.
+
+If the value is set to `0`, than videos will be deleted every time Plexorcist is run.
+
+If the value is set to, for eg. `1d`, it will delete videos older than 1 day. It supports any combination and you can have all of them or just some.
+
+```
+<number>d - number of days
+<number>h - number of hours
+<number>m - number of hours
+```
 
 ## i18n
 
