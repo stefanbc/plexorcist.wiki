@@ -2,42 +2,40 @@ Before running Plexorcist for the first time, make sure this setting is enabled 
 
 ![Screenshot 2023-04-20 at 12 25 26 PM](https://user-images.githubusercontent.com/1278794/233322472-37f2baa5-1a2f-4b5f-a16f-54dd7eb96109.png)
 
-You will also need to edit `plexorcist.config.json`. You could do something like this:
+You will also need to edit `plexorcist.ini`. You could do something like this:
 
 ```bash
 cd Plexorcist
-nano plexorcist.config.json
+nano plexorcist.ini
 ```
 
 The default file looks like this:
 
-```json
-{
-  "PLEX_HOSTNAME": "localhost",
-  "PLEX_PORT": 32400,
-  "PLEX_TOKEN": "<your_plex_token_here>",
-  "PLEX_LIBRARIES": [0, 1],
-  "IFTTT_WEBHOOK": "<your_ifttt_webhook_url_here>",
-  "WHITELIST": ["SERIES 1", "MOVIE 1"],
-  "I18N": {
-    "WHITELISTED": "{} is whitelisted!",
-    "REMOVED": "{} watched videos were removed and {} GB reclaimed:",
-    "NOTIFICATION": "Notification sent!",
-    "IFTTT_ERROR": "IFTTT Webhook URL not set!",
-    "NO_VIDEOS": "No videos to delete!"
-  }
-}
+```ini
+[plex]
+hostname = localhost
+port = 32400
+token = <your_plex_token_here>
+libraries = 0, 1
+ifttt_webhook = <your_ifttt_webhook_url_here>
+whitelist = SERIES 1, MOVIE 1
+[i18n]
+whitelisted = {} is whitelisted!
+removed = {} watched videos were removed and {} GB reclaimed:
+notification = Notification sent!
+ifttt_error = IFTTT Webhook URL not set!
+no_videos = No videos to delete!
 ```
 
-## PLEX_HOSTNAME
+## hostname
 
 If you're running Plexorcist on the same machine as Plex than you can leave this as `localhost` or change it to the appropriate hostname.
 
-## PLEX_PORT
+## port
 
 The default port is `32400`, but you can change it according to your installation.
 
-## PLEX_TOKEN
+## token
 
 In the Plex web interface, open the page of any piece of media (this represents the last child of that media, whether it's a show or a movie). Next to the Edit button you should see three dots. Clicking on those should open a menu like bellow.
 
@@ -47,27 +45,27 @@ Click on `Get Info` and then in the modal that pops up, in the bottom left click
 
 You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
-## PLEX_LIBRARIES
+## libraries
 
-Same as before, open the Plex web interface. Open the library or libraries you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and add it to the `PLEX_LIBRARIES` list.
+Same as before, open the Plex web interface. Open the library or libraries you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and add it to the `libraries` list.
 
-## IFTTT_WEBHOOK
+## ifttt_webhook
 
 This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info, on how to use IFTTT webhooks, [here](https://ifttt.com/maker_webhooks).
 
-A valid `IFTTT_WEBHOOK` would look something like this:
+A valid `ifttt_webhook` would look something like this:
 
 ```
 https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_IFTTT>
 ```
 
-## WHITELIST
+## whitelist
 
 You can add as many Movies and TV Shows you want, in the whitelist, and they will be ignored by Plexorcist.
 
-## I18N
+## i18n
 
-You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/Plexorcist/wiki/I18N---King-James-Version).
+You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/Plexorcist/wiki/I18N-King-James-Version).
 
 ***
 
