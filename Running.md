@@ -1,19 +1,19 @@
 Run Plexorcist using the following command:
 
 ```bash
-  ./plexorcist.py
+./plexorcist.py
 ```
 
 You can also set Plexorcist to run as a cronjob, like so:
 
 ```bash
-  crontab -e
+crontab -e
 ```
 
 Add a new line to the cronjob file
 
 ```bash
-  0 */4 * * * /usr/bin/python3 /path/to/Plexorcist/plexorcist.py
+0 */4 * * * /usr/bin/python3 /path/to/Plexorcist/plexorcist.py
 ```
 
 In the above example, Plexorcist will run at an interval of 4h.
