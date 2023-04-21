@@ -2,7 +2,14 @@ Before running Plexorcist for the first time, make sure this setting is enabled 
 
 ![Screenshot 2023-04-20 at 12 25 26 PM](https://user-images.githubusercontent.com/1278794/233322472-37f2baa5-1a2f-4b5f-a16f-54dd7eb96109.png)
 
-You will also need to edit `plexorcist.config.json`. The default file looks like this:
+You will also need to edit `plexorcist.config.json`. You could do something like this:
+
+```bash
+cd Plexorcist
+nano plexorcist.config.json
+```
+
+The default file looks like this:
 
 ```json
 {
