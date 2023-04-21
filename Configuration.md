@@ -68,7 +68,7 @@ You can add as many Movies and TV Shows you want, in the whitelist, and they wil
 
 Plexorcist gives you the ability to delete only videos older than a set time. The value for this parameter can be either `0` or something like `1d 3h 4m`.
 
-If the value is set to `0`, than videos will be deleted every time Plexorcist is run.
+If the value is set to `0`, then videos will be deleted every time Plexorcist is run.
 
 If the value is set to, for eg. `1d`, it will delete videos older than 1 day. It supports any combination and you can have all of them or just some.
 
