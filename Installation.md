@@ -1,4 +1,4 @@
-### Recommended
+## Recommended
 
 Run this command in your terminal
 
@@ -6,7 +6,7 @@ Run this command in your terminal
 wget -O - https://raw.githubusercontent.com/stefanbc/Plexorcist/main/plexorcist.install.sh | bash
 ```
 
-### Manually
+## Manually
 
 Clone Plexorcist
 
