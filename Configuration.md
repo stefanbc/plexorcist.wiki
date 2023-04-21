@@ -6,22 +6,19 @@ You will also need to edit `plexorcist.config.json`. The default file looks like
 
 ```json
 {
-    "PLEX_HOSTNAME": "localhost",
-    "PLEX_PORT": 32400,
-    "PLEX_TOKEN": "<your_plex_token_here>",
-    "PLEX_LIBRARY": 0,
-    "IFTTT_WEBHOOK": "<your_ifttt_webhook_url_here>",
-    "WHITELIST": [
-        "SERIES 1",
-        "MOVIE 1"
-    ],
-    "I18N": {
-        "WHITELISTED": "{} is whitelisted!",
-        "REMOVED": "{} watched videos were removed and {} GB reclaimed:",
-        "NOTIFICATION": "Notification sent!",
-        "IFTTT_ERROR": "IFTTT Webhook URL not set!",
-        "NO_VIDEOS": "No videos to delete!"
-    }
+  "PLEX_HOSTNAME": "localhost",
+  "PLEX_PORT": 32400,
+  "PLEX_TOKEN": "<your_plex_token_here>",
+  "PLEX_LIBRARIES": [0, 1],
+  "IFTTT_WEBHOOK": "<your_ifttt_webhook_url_here>",
+  "WHITELIST": ["SERIES 1", "MOVIE 1"],
+  "I18N": {
+    "WHITELISTED": "{} is whitelisted!",
+    "REMOVED": "{} watched videos were removed and {} GB reclaimed:",
+    "NOTIFICATION": "Notification sent!",
+    "IFTTT_ERROR": "IFTTT Webhook URL not set!",
+    "NO_VIDEOS": "No videos to delete!"
+  }
 }
 ```
 
@@ -43,9 +40,9 @@ Click on `Get Info` and then in the modal that pops up, in the bottom left click
 
 You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
-## PLEX_LIBRARY
+## PLEX_LIBRARIES
 
-Same as before, open the Plex web interface. Open the library you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and use it as your `PLEX_LIBRARY` value.
+Same as before, open the Plex web interface. Open the library or libraries you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and add it to the `PLEX_LIBRARIES` list.
 
 ## IFTTT_WEBHOOK
 
