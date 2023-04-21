@@ -1,25 +1,35 @@
-Download the latest release zip file from [here](https://github.com/stefanbc/Plexorcist/releases) or clone the repo:
+### Recommended
+
+Run this command in your terminal
 
 ```bash
-  git clone https://github.com/stefanbc/Plexorcist.git
+wget -O - https://raw.githubusercontent.com/stefanbc/Plexorcist/main/plexorcist.install.sh | bash
 ```
 
-Open Plexorcist:
+### Manually
+
+Clone Plexorcist
 
 ```bash
-  cd Plexorcist
+git clone https://github.com/stefanbc/Plexorcist.git
 ```
 
-Install the dependencies:
+Open Plexorcist
 
 ```bash
-  pip install -r requirements.txt
+cd Plexorcist
 ```
 
-Give permissions to Plexorcist:
+Install the dependencies
 
 ```bash
-  chmod +x plexorcist.py
+pip install -r requirements.txt
+```
+
+Give permissions to Plexorcist
+
+```bash
+chmod +x plexorcist.py
 ```
 
 Checkout how to configure Plexorcist [here](https://github.com/stefanbc/Plexorcist/wiki/Configuration) and how to run it [here](https://github.com/stefanbc/Plexorcist/wiki/Running).
