@@ -13,7 +13,7 @@ crontab -e
 Add a new line to the cronjob file
 
 ```bash
-0 */4 * * * /usr/bin/python3 /path/to/Plexorcist/plexorcist.py
+0 */4 * * * /usr/bin/python /path/to/Plexorcist/plexorcist.py
 ```
 
 In the above example, Plexorcist will run at an interval of 4h.
