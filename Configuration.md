@@ -75,7 +75,7 @@ If the value is set to, for eg. `1d`, it will delete videos older than 1 day. It
 ```
 <number>d - number of days
 <number>h - number of hours
-<number>m - number of hours
+<number>m - number of minutes
 ```
 
 ## i18n
