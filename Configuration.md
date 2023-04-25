@@ -5,7 +5,7 @@ Before running Plexorcist for the first time, make sure this setting is enabled 
 After making sure the setting is enabled you can run the bellow command to configure Plexorcist:
 
 ```bash
-./plexorcist.py --update-config
+./plexorcist.py --config
 ```
 
 This will prompt you for the required values in the `plexorcist.ini` config file. Bellow you'll find how you can obtain each value, for each of the required keys.
