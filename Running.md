@@ -17,3 +17,15 @@ Add a new line to the cronjob file
 ```
 
 In the above example, Plexorcist will run at an interval of 4h.
+
+# Available commands
+
+Plexorcist has multiple commands that you use for different actions. You can use the `--help` argument to output all of these commands.
+
+## --config
+
+This argument will prompt you to configure Plexorcist. More info can be found [here](https://github.com/stefanbc/Plexorcist/wiki/Configuration).
+
+## --version
+
+This argument will output the current version of Plexorcist installed.
