@@ -24,7 +24,7 @@ In the above example, Plexorcist will run at an interval of 4h.
 
 # Available commands
 
-Plexorcist has multiple commands that you use for different actions. You can use the `--help` argument to output all of these commands.
+Plexorcist has multiple commands that you can use, for different actions. You can use the `--help` argument to output all of these commands.
 
 ## --config
 
