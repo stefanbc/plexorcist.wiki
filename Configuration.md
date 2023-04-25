@@ -2,10 +2,17 @@ Before running Plexorcist for the first time, make sure this setting is enabled 
 
 ![Screenshot 2023-04-20 at 12 25 26 PM](https://user-images.githubusercontent.com/1278794/233322472-37f2baa5-1a2f-4b5f-a16f-54dd7eb96109.png)
 
-You will also need to edit `plexorcist.ini`. You could do something like this:
+After making sure the setting is enabled you can run the bellow command to configure Plexorcist:
 
 ```bash
-cd Plexorcist
+./plexorcist.py --update-config
+```
+
+This will prompt you for the required values in the `plexorcist.ini` config file. Bellow you'll find how you can obtain each value, for each of the required keys.
+
+Alternatively, if you're comfortable with the command line, you can edit the `plexorcist.ini` file directly. You could do something like this:
+
+```bash
 nano plexorcist.ini
 ```
 
@@ -20,6 +27,7 @@ libraries = 0, 1
 ifttt_webhook = <your_ifttt_webhook_url_here>
 whitelist = SERIES 1, MOVIE 1
 older_than = 1d 4h 30m
+
 [i18n]
 whitelisted = {} is whitelisted!
 removed = {} watched videos were removed and {} GB reclaimed:
