@@ -1,8 +1,12 @@
-Run Plexorcist using the following command:
+# Default
+
+Run Plexorcist using the following command (if you're in the Plexorcist folder):
 
 ```bash
 ./plexorcist.py
 ```
+
+# Cronjob
 
 You can also set Plexorcist to run as a cronjob, like so:
 
@@ -10,7 +14,7 @@ You can also set Plexorcist to run as a cronjob, like so:
 crontab -e
 ```
 
-Add a new line to the cronjob file
+Add a new line to the cronjob file:
 
 ```bash
 0 */4 * * * /usr/bin/python /path/to/Plexorcist/plexorcist.py
