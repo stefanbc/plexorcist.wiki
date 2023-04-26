@@ -46,13 +46,14 @@ The default port is `32400`, but you can change it according to your installatio
 
 ## token
 
-In the Plex web interface, open the page of any piece of media (this represents the last child of that media, whether it's a show or a movie). Next to the Edit button you should see three dots. Clicking on those should open a menu like bellow.
+You can follow this [guide](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/) or follow the bellow steps:
+
+1. In the Plex web interface, open the page of any piece of media (this represents the last child of that media, whether it's a show or a movie). Next to the Edit button you should see three dots. Clicking on those should open a menu like bellow.
 
 ![Screenshot 2023-04-20 at 12 10 09 PM](https://user-images.githubusercontent.com/1278794/233318377-4bbb3e7d-5cb4-4120-a432-29befdc5ffed.png)
 
-Click on `Get Info` and then in the modal that pops up, in the bottom left click on `View XML`. This will open the media metadata in the form of XML, in a new tab. From the URL of that tab you can extract the `X-Plex-Token` which coincidentally is the last parameter in the URL.
-
-You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
+2. Click on `Get Info` and then in the modal that pops up, in the bottom left click on `View XML`. This will open the media metadata in the form of XML, in a new tab. From the URL of that tab you can extract the `X-Plex-Token` which coincidentally is the last parameter in the URL.
+3. You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
 ## libraries
 
