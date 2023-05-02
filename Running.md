@@ -17,7 +17,7 @@ crontab -e
 Add a new line to the cronjob file:
 
 ```bash
-0 */4 * * * /usr/bin/python /path/to/Plexorcist/plexorcist.py
+0 */4 * * * /usr/bin/python /path/to/plexorcist/plexorcist.py
 ```
 
 In the above example, Plexorcist will run at an interval of 4h.
@@ -28,7 +28,7 @@ Plexorcist has multiple commands that you can use, for different actions. You ca
 
 ## --config
 
-This argument will prompt you to configure Plexorcist. More info can be found [here](https://github.com/stefanbc/Plexorcist/wiki/Configuration).
+This argument will prompt you to configure Plexorcist. More info can be found [here](https://github.com/stefanbc/plexorcist/wiki/Configuration).
 
 ## --version
 
