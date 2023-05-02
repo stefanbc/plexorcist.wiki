@@ -89,8 +89,8 @@ If the value is set to, for eg. `1d`, it will delete videos older than 1 day. It
 
 ## i18n
 
-You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/Plexorcist/wiki/I18N-King-James-Version).
+You can change the strings to another language or if you're feeling extra fancy use [these ones](https://github.com/stefanbc/plexorcist/wiki/I18N-King-James-Version).
 
 ***
 
-If you followed this guide correctly, you should be able to run Plexorcist by following this [guide](https://github.com/stefanbc/Plexorcist/wiki/Running).
+If you followed this guide correctly, you should be able to run Plexorcist by following this [guide](https://github.com/stefanbc/plexorcist/wiki/Running).
