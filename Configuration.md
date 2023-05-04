@@ -23,7 +23,7 @@ The default file looks like this:
 hostname = localhost
 port = 32400
 token = <your_plex_token_here>
-libraries = 0, 1
+libraries = Movies, 1
 ifttt_webhook = <your_ifttt_webhook_url_here>
 whitelist = SERIES 1, MOVIE 1
 older_than = 1d 4h 30m
@@ -57,7 +57,15 @@ You can follow this [guide](https://support.plex.tv/articles/204059436-finding-a
 
 ## libraries
 
-Same as before, open the Plex web interface. Open the library or libraries you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and add it to the `libraries` list.
+This should be a comma separated list of library names and / or ids. You can use it in any form you're comfortable with. Possible values:
+
+```
+libraries = Movies, 1
+libraries = Movies, TV Shows
+libraries = 0, 1, 2 
+```
+
+If you're going to use ids you'll need to know the library id. You can find the id of a library by opening the Plex web interface. Open the library or libraries you want to use Plexorcist on, and from the url you can extract the library id. Find the `source` parameter and add it to the `libraries` list.
 
 ## ifttt_webhook
 
