@@ -25,7 +25,7 @@ port = 32400
 token = <your_plex_token_here>
 libraries = Movies, 1
 ifttt_webhook = <your_ifttt_webhook_url_here>
-whitelist = SERIES 1, MOVIE 1
+whitelist = Series 1, Movie 1
 older_than = 1d 4h 30m
 
 [i18n]
