@@ -6,6 +6,8 @@ Run Plexorcist using the following command (if you're in the Plexorcist folder):
 ./plexorcist.py
 ```
 
+If you're running Plexorcist for the first time, it will ask you to configure it. You can also use the [--config](#--config) argument.
+
 # Cronjob
 
 You can also set Plexorcist to run as a cronjob, like so:
