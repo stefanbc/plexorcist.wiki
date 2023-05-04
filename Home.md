@@ -4,7 +4,7 @@ In this tome, one shall find a comprehensive list of the contents therein, arran
 
 * [Installation](https://github.com/stefanbc/plexorcist/wiki/Installation)
 * [Configuration](https://github.com/stefanbc/plexorcist/wiki/Configuration)
-    * [I18N King James Version](https://github.com/stefanbc/plexorcist/wiki/I18N-King-James-Version)
+  * [I18N King James Version](https://github.com/stefanbc/plexorcist/wiki/I18N-King-James-Version)
 * [Running](https://github.com/stefanbc/plexorcist/wiki/Running)
 * [Development](https://github.com/stefanbc/plexorcist/wiki/Development)
 
