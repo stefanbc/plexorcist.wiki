@@ -38,13 +38,25 @@ no_videos = No videos to delete!
 
 ## hostname
 
+|Required|Type|
+|---|---|
+|*yes*|*string*|
+
 If you're running Plexorcist on the same machine as Plex than you can leave this as `localhost` or change it to the appropriate hostname.
 
 ## port
 
+|Required|Type|
+|---|---|
+|*yes*|*int*|
+
 The default port is `32400`, but you can change it according to your installation.
 
 ## token
+
+|Required|Type|
+|---|---|
+|*yes*|*string*|
 
 You can follow this [guide](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/) or follow the bellow steps:
 
@@ -56,6 +68,10 @@ You can follow this [guide](https://support.plex.tv/articles/204059436-finding-a
 3. You can now replace `<your_plex_token_here>` with the `X-Plex-Token` value.
 
 ## libraries
+
+|Required|Type|
+|---|---|
+|*yes*|*string / int list*|
 
 This should be a comma separated list of library names and / or ids. You can use it in any form you're comfortable with. Possible values:
 
@@ -69,6 +85,10 @@ If you're going to use ids you'll need to know the library id. You can find the 
 
 ## ifttt_webhook
 
+|Required|Type|
+|---|---|
+|*no*|*url*|
+
 This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info, on how to use IFTTT webhooks, [here](https://ifttt.com/maker_webhooks).
 
 A valid `ifttt_webhook` would look something like this:
@@ -79,9 +99,17 @@ https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_I
 
 ## whitelist
 
+|Required|Type|
+|---|---|
+|*no*|*string list*|
+
 You can add as many Movies and TV Shows you want, in the whitelist, and they will be ignored by Plexorcist.
 
 ## older_than
+
+|Required|Type|
+|---|---|
+|*no*|*string or int*|
 
 Plexorcist gives you the ability to delete only videos older than a set time. The value for this parameter can be either `0` or something like `1d 3h 4m`.
 
