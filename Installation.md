@@ -3,7 +3,7 @@
 Run this command in your terminal
 
 ```bash
-wget -O - https://raw.githubusercontent.com/stefanbc/plexorcist/main/plexorcist.sh | bash
+wget -qO - https://raw.githubusercontent.com/stefanbc/plexorcist/main/plexorcist.sh | bash
 ```
 
 ## Manually
