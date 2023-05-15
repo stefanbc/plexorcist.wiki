@@ -1,4 +1,4 @@
-If you would like to update Plexorcist, and keep your logs and CSV file, you can use the following commands.
+If you would like to update Plexorcist, and keep your logs and CSV file, you can use the following commands, with the Plexorcist bash file.
 
 ## --check
 
