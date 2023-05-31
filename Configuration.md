@@ -25,6 +25,7 @@ port = 32400
 token = <your_plex_token_here>
 libraries = Movies, 1
 ifttt_webhook = <your_ifttt_webhook_url_here>
+pushbullet_key = <your_pushbullet_api_key_here>
 whitelist = Series 1, Movie 1
 older_than = 1d 4h 30m
 
@@ -89,13 +90,23 @@ If you're going to use ids you'll need to know the library id. You can find the 
 |---|---|
 |*no*|*url*|
 
-This is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info, on how to use IFTTT webhooks, [here](https://ifttt.com/maker_webhooks).
+Setting this config key is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can find more info, on how to use IFTTT webhooks, [here](https://ifttt.com/maker_webhooks).
 
 A valid `ifttt_webhook` would look something like this:
 
 ```
 https://maker.ifttt.com/trigger/<name_of_your_hook>/with/key/<key_generated_by_IFTTT>
 ```
+
+## pushbullet_key
+
+|Required|Type|
+|---|---|
+|*no*|*string*|
+
+Setting this config key is optional, so you don't have to add it. I wanted a way to get notified if the script ran and what items were deleted from Plex. You can read more about the Pushbullet API [here](https://docs.pushbullet.com/#api-quick-start).
+
+You can generate a new Pushbullet API key, from your account settings [here](https://www.pushbullet.com/#settings/account).
 
 ## whitelist
 
